@@ -1,0 +1,7 @@
+{
+  "name": "MediReg Jobs",
+  "description": "Medical job seeker registration portal for Doctors, Nursing, Pharmacy, and Paramedical professionals with credentials, document verification, and specialized categories.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
+

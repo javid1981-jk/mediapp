@@ -1,0 +1,47 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Center group scaled to 66dp safe zone (inside 108dp) -->
+    <group
+        android:pivotX="54"
+        android:pivotY="54">
+        <!-- Medical Cross Base -->
+        <path
+            android:fillColor="#E0F2F1"
+            android:pathData="M48,27 h12 v15 h15 v12 h-15 v15 h-12 v-15 h-15 v-12 h15 Z" />
+        <!-- Inner Cross Accent -->
+        <path
+            android:fillColor="#00B4D8"
+            android:pathData="M51,30 h6 v15 h15 v6 h-15 v15 h-6 v-15 h-15 v-6 h15 Z" />
+        <!-- Medical Stethoscope / Caduceus Curve -->
+        <path
+            android:strokeColor="#FFFFFF"
+            android:strokeWidth="3.5"
+            android:strokeLineCap="round"
+            android:strokeLineJoin="round"
+            android:fillColor="#00000000"
+            android:pathData="M38,40 C38,62 48,72 54,72 C60,72 70,62 70,40" />
+        <path
+            android:strokeColor="#FFFFFF"
+            android:strokeWidth="3.5"
+            android:strokeLineCap="round"
+            android:fillColor="#00000000"
+            android:pathData="M54,72 L54,81" />
+        <!-- Stethoscope Chest Piece -->
+        <path
+            android:fillColor="#80DEEA"
+            android:strokeColor="#FFFFFF"
+            android:strokeWidth="1.5"
+            android:pathData="M54,84m-4.5,0a4.5,4.5 0 1,1 9,0a4.5,4.5 0 1,1 -9,0" />
+        <!-- Stethoscope Earpieces -->
+        <path
+            android:fillColor="#FFFFFF"
+            android:pathData="M38,38m-2.5,0a2.5,2.5 0 1,1 5,0a2.5,2.5 0 1,1 -5,0" />
+        <path
+            android:fillColor="#FFFFFF"
+            android:pathData="M70,38m-2.5,0a2.5,2.5 0 1,1 5,0a2.5,2.5 0 1,1 -5,0" />
+    </group>
+</vector>
+
